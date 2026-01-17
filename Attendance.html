@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Attendance Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="attendance-container">
+        <h1>Attendance Management System</h1>
+
+        <!-- Department & Year Selection -->
+        <div class="filter">
+            <label for="department">Department:</label>
+            <select id="department">
+                <option value="CSE">CSE</option>
+                <!-- <option value="ECE">ECE</option> -->
+                <option value="MECH">MECH</option>
+                <option value="AGRI">AGRI</option>
+            </select>
+
+            <label for="year">Year:</label>
+            <select id="year">
+                <option value="1st">1st</option>
+                <option value="2nd">2nd</option>
+                <option value="3rd">3rd</option>
+                <option value="4th">4th</option>
+            </select>
+        </div>
+
+        <!-- Student Attendance Table -->
+         <div class="table-container">
+
+        <table id="studentTable">
+            <thead>
+                <tr>
+                    <th>Reg No</th>
+                    <th>Student Name</th>
+                    <th>Present</th>
+                    <th>Absent</th>
+                    <th>OD</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Student rows will be added dynamically via JS -->
+            </tbody>
+        </table>
+    </div>
+
+        <button id="submitAttendance">Submit Attendance</button>
+
+        <!-- Attendance Summary -->
+        <div id="summary">
+            <h3>Attendance Summary</h3>
+            <p id="presentList">Present (0): </p>
+            <p id="absentList">Absent (0): </p>
+            <p id="odList">OD (0): </p>
+            <p id="attendanceDate">Date: </p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
